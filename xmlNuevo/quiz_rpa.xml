@@ -1,0 +1,843 @@
+<?xml-stylesheet type="text/xsl" href="SinNombre6.xslt"?>
+<DATA>
+
+	<ROW>
+		<pregunta_id>1</pregunta_id>
+		<enunciado>¿Qué significa RPA?</enunciado>
+		<respuesta>Robotic Process Automation</respuesta>
+		<es_correcta>1</es_correcta>
+	</ROW>
+
+	<ROW>
+		<pregunta_id>1</pregunta_id>
+		<enunciado>¿Qué significa RPA?</enunciado>
+		<respuesta>Remote Program Access</respuesta>
+		<es_correcta>0</es_correcta>
+	</ROW>
+
+	<ROW>
+		<pregunta_id>1</pregunta_id>
+		<enunciado>¿Qué significa RPA?</enunciado>
+		<respuesta>Rapid Process Analysis</respuesta>
+		<es_correcta>0</es_correcta>
+	</ROW>
+
+	<ROW>
+		<pregunta_id>2</pregunta_id>
+		<enunciado>¿Cuál es el objetivo principal de RPA?</enunciado>
+		<respuesta>Automatizar tareas repetitivas</respuesta>
+		<es_correcta>1</es_correcta>
+	</ROW>
+
+	<ROW>
+		<pregunta_id>2</pregunta_id>
+		<enunciado>¿Cuál es el objetivo principal de RPA?</enunciado>
+		<respuesta>Crear hardware</respuesta>
+		<es_correcta>0</es_correcta>
+	</ROW>
+
+	<ROW>
+		<pregunta_id>2</pregunta_id>
+		<enunciado>¿Cuál es el objetivo principal de RPA?</enunciado>
+		<respuesta>Diseñar juegos</respuesta>
+		<es_correcta>0</es_correcta>
+	</ROW>
+
+	<ROW>
+		<pregunta_id>3</pregunta_id>
+		<enunciado>¿Qué tipo de tareas automatiza RPA?</enunciado>
+		<respuesta>Tareas repetitivas</respuesta>
+		<es_correcta>1</es_correcta>
+	</ROW>
+
+	<ROW>
+		<pregunta_id>3</pregunta_id>
+		<enunciado>¿Qué tipo de tareas automatiza RPA?</enunciado>
+		<respuesta>Tareas creativas</respuesta>
+		<es_correcta>0</es_correcta>
+	</ROW>
+
+	<ROW>
+		<pregunta_id>3</pregunta_id>
+		<enunciado>¿Qué tipo de tareas automatiza RPA?</enunciado>
+		<respuesta>Diseño gráfico</respuesta>
+		<es_correcta>0</es_correcta>
+	</ROW>
+
+	<ROW>
+		<pregunta_id>4</pregunta_id>
+		<enunciado>¿Qué herramienta es de RPA?</enunciado>
+		<respuesta>UiPath</respuesta>
+		<es_correcta>1</es_correcta>
+	</ROW>
+
+	<ROW>
+		<pregunta_id>4</pregunta_id>
+		<enunciado>¿Qué herramienta es de RPA?</enunciado>
+		<respuesta>Photoshop</respuesta>
+		<es_correcta>0</es_correcta>
+	</ROW>
+
+	<ROW>
+		<pregunta_id>4</pregunta_id>
+		<enunciado>¿Qué herramienta es de RPA?</enunciado>
+		<respuesta>Word</respuesta>
+		<es_correcta>0</es_correcta>
+	</ROW>
+
+	<ROW>
+		<pregunta_id>5</pregunta_id>
+		<enunciado>¿RPA requiere cambiar sistemas existentes?</enunciado>
+		<respuesta>No necesariamente</respuesta>
+		<es_correcta>1</es_correcta>
+	</ROW>
+
+	<ROW>
+		<pregunta_id>5</pregunta_id>
+		<enunciado>¿RPA requiere cambiar sistemas existentes?</enunciado>
+		<respuesta>Siempre sí</respuesta>
+		<es_correcta>0</es_correcta>
+	</ROW>
+
+	<ROW>
+		<pregunta_id>5</pregunta_id>
+		<enunciado>¿RPA requiere cambiar sistemas existentes?</enunciado>
+		<respuesta>Nunca funciona</respuesta>
+		<es_correcta>0</es_correcta>
+	</ROW>
+
+	<ROW>
+		<pregunta_id>6</pregunta_id>
+		<enunciado>¿Qué sector usa RPA frecuentemente?</enunciado>
+		<respuesta>Banca</respuesta>
+		<es_correcta>1</es_correcta>
+	</ROW>
+
+	<ROW>
+		<pregunta_id>6</pregunta_id>
+		<enunciado>¿Qué sector usa RPA frecuentemente?</enunciado>
+		<respuesta>Agricultura</respuesta>
+		<es_correcta>0</es_correcta>
+	</ROW>
+
+	<ROW>
+		<pregunta_id>6</pregunta_id>
+		<enunciado>¿Qué sector usa RPA frecuentemente?</enunciado>
+		<respuesta>Deporte</respuesta>
+		<es_correcta>0</es_correcta>
+	</ROW>
+
+	<ROW>
+		<pregunta_id>7</pregunta_id>
+		<enunciado>¿Qué tarea es ideal para RPA?</enunciado>
+		<respuesta>Entrada de datos</respuesta>
+		<es_correcta>1</es_correcta>
+	</ROW>
+
+	<ROW>
+		<pregunta_id>7</pregunta_id>
+		<enunciado>¿Qué tarea es ideal para RPA?</enunciado>
+		<respuesta>Pintar cuadros</respuesta>
+		<es_correcta>0</es_correcta>
+	</ROW>
+
+	<ROW>
+		<pregunta_id>7</pregunta_id>
+		<enunciado>¿Qué tarea es ideal para RPA?</enunciado>
+		<respuesta>Diseño 3D</respuesta>
+		<es_correcta>0</es_correcta>
+	</ROW>
+
+	<ROW>
+		<pregunta_id>8</pregunta_id>
+		<enunciado>¿RPA puede trabajar 24/7?</enunciado>
+		<respuesta>Sí</respuesta>
+		<es_correcta>1</es_correcta>
+	</ROW>
+
+	<ROW>
+		<pregunta_id>8</pregunta_id>
+		<enunciado>¿RPA puede trabajar 24/7?</enunciado>
+		<respuesta>No</respuesta>
+		<es_correcta>0</es_correcta>
+	</ROW>
+
+	<ROW>
+		<pregunta_id>8</pregunta_id>
+		<enunciado>¿RPA puede trabajar 24/7?</enunciado>
+		<respuesta>Solo fines de semana</respuesta>
+		<es_correcta>0</es_correcta>
+	</ROW>
+
+	<ROW>
+		<pregunta_id>9</pregunta_id>
+		<enunciado>¿Qué lenguaje se usa mucho en RPA?</enunciado>
+		<respuesta>Python</respuesta>
+		<es_correcta>1</es_correcta>
+	</ROW>
+
+	<ROW>
+		<pregunta_id>9</pregunta_id>
+		<enunciado>¿Qué lenguaje se usa mucho en RPA?</enunciado>
+		<respuesta>HTML</respuesta>
+		<es_correcta>0</es_correcta>
+	</ROW>
+
+	<ROW>
+		<pregunta_id>9</pregunta_id>
+		<enunciado>¿Qué lenguaje se usa mucho en RPA?</enunciado>
+		<respuesta>CSS</respuesta>
+		<es_correcta>0</es_correcta>
+	</ROW>
+
+	<ROW>
+		<pregunta_id>10</pregunta_id>
+		<enunciado>¿Qué hace un bot de RPA?</enunciado>
+		<respuesta>Automatiza tareas</respuesta>
+		<es_correcta>1</es_correcta>
+	</ROW>
+
+	<ROW>
+		<pregunta_id>10</pregunta_id>
+		<enunciado>¿Qué hace un bot de RPA?</enunciado>
+		<respuesta>Cocina</respuesta>
+		<es_correcta>0</es_correcta>
+	</ROW>
+
+	<ROW>
+		<pregunta_id>10</pregunta_id>
+		<enunciado>¿Qué hace un bot de RPA?</enunciado>
+		<respuesta>Dibuja</respuesta>
+		<es_correcta>0</es_correcta>
+	</ROW>
+
+	<ROW>
+		<pregunta_id>11</pregunta_id>
+		<enunciado>¿RPA reemplaza completamente a humanos?</enunciado>
+		<respuesta>No</respuesta>
+		<es_correcta>1</es_correcta>
+	</ROW>
+
+	<ROW>
+		<pregunta_id>11</pregunta_id>
+		<enunciado>¿RPA reemplaza completamente a humanos?</enunciado>
+		<respuesta>Sí</respuesta>
+		<es_correcta>0</es_correcta>
+	</ROW>
+
+	<ROW>
+		<pregunta_id>11</pregunta_id>
+		<enunciado>¿RPA reemplaza completamente a humanos?</enunciado>
+		<respuesta>Siempre</respuesta>
+		<es_correcta>0</es_correcta>
+	</ROW>
+
+	<ROW>
+		<pregunta_id>12</pregunta_id>
+		<enunciado>¿Qué es un proceso estructurado?</enunciado>
+		<respuesta>Proceso con reglas claras</respuesta>
+		<es_correcta>1</es_correcta>
+	</ROW>
+
+	<ROW>
+		<pregunta_id>12</pregunta_id>
+		<enunciado>¿Qué es un proceso estructurado?</enunciado>
+		<respuesta>Creativo</respuesta>
+		<es_correcta>0</es_correcta>
+	</ROW>
+
+	<ROW>
+		<pregunta_id>12</pregunta_id>
+		<enunciado>¿Qué es un proceso estructurado?</enunciado>
+		<respuesta>Aleatorio</respuesta>
+		<es_correcta>0</es_correcta>
+	</ROW>
+
+	<ROW>
+		<pregunta_id>13</pregunta_id>
+		<enunciado>¿Qué tipo de datos usa RPA mejor?</enunciado>
+		<respuesta>Datos estructurados</respuesta>
+		<es_correcta>1</es_correcta>
+	</ROW>
+
+	<ROW>
+		<pregunta_id>13</pregunta_id>
+		<enunciado>¿Qué tipo de datos usa RPA mejor?</enunciado>
+		<respuesta>Imágenes</respuesta>
+		<es_correcta>0</es_correcta>
+	</ROW>
+
+	<ROW>
+		<pregunta_id>13</pregunta_id>
+		<enunciado>¿Qué tipo de datos usa RPA mejor?</enunciado>
+		<respuesta>Audio</respuesta>
+		<es_correcta>0</es_correcta>
+	</ROW>
+
+	<ROW>
+		<pregunta_id>14</pregunta_id>
+		<enunciado>¿RPA puede usar interfaces gráficas?</enunciado>
+		<respuesta>Sí</respuesta>
+		<es_correcta>1</es_correcta>
+	</ROW>
+
+	<ROW>
+		<pregunta_id>14</pregunta_id>
+		<enunciado>¿RPA puede usar interfaces gráficas?</enunciado>
+		<respuesta>No</respuesta>
+		<es_correcta>0</es_correcta>
+	</ROW>
+
+	<ROW>
+		<pregunta_id>14</pregunta_id>
+		<enunciado>¿RPA puede usar interfaces gráficas?</enunciado>
+		<respuesta>Nunca</respuesta>
+		<es_correcta>0</es_correcta>
+	</ROW>
+
+	<ROW>
+		<pregunta_id>15</pregunta_id>
+		<enunciado>¿Qué empresa creó UiPath?</enunciado>
+		<respuesta>Rumanía</respuesta>
+		<es_correcta>1</es_correcta>
+	</ROW>
+
+	<ROW>
+		<pregunta_id>15</pregunta_id>
+		<enunciado>¿Qué empresa creó UiPath?</enunciado>
+		<respuesta>España</respuesta>
+		<es_correcta>0</es_correcta>
+	</ROW>
+
+	<ROW>
+		<pregunta_id>15</pregunta_id>
+		<enunciado>¿Qué empresa creó UiPath?</enunciado>
+		<respuesta>USA</respuesta>
+		<es_correcta>0</es_correcta>
+	</ROW>
+
+	<ROW>
+		<pregunta_id>16</pregunta_id>
+		<enunciado>¿Qué hace Automation Anywhere?</enunciado>
+		<respuesta>Automatiza procesos</respuesta>
+		<es_correcta>1</es_correcta>
+	</ROW>
+
+	<ROW>
+		<pregunta_id>16</pregunta_id>
+		<enunciado>¿Qué hace Automation Anywhere?</enunciado>
+		<respuesta>Diseña webs</respuesta>
+		<es_correcta>0</es_correcta>
+	</ROW>
+
+	<ROW>
+		<pregunta_id>16</pregunta_id>
+		<enunciado>¿Qué hace Automation Anywhere?</enunciado>
+		<respuesta>Edita fotos</respuesta>
+		<es_correcta>0</es_correcta>
+	</ROW>
+
+	<ROW>
+		<pregunta_id>17</pregunta_id>
+		<enunciado>¿RPA puede integrarse con IA?</enunciado>
+		<respuesta>Sí</respuesta>
+		<es_correcta>1</es_correcta>
+	</ROW>
+
+	<ROW>
+		<pregunta_id>17</pregunta_id>
+		<enunciado>¿RPA puede integrarse con IA?</enunciado>
+		<respuesta>No</respuesta>
+		<es_correcta>0</es_correcta>
+	</ROW>
+
+	<ROW>
+		<pregunta_id>17</pregunta_id>
+		<enunciado>¿RPA puede integrarse con IA?</enunciado>
+		<respuesta>Nunca</respuesta>
+		<es_correcta>0</es_correcta>
+	</ROW>
+
+	<ROW>
+		<pregunta_id>18</pregunta_id>
+		<enunciado>¿Qué es scraping en RPA?</enunciado>
+		<respuesta>Extraer datos web</respuesta>
+		<es_correcta>1</es_correcta>
+	</ROW>
+
+	<ROW>
+		<pregunta_id>18</pregunta_id>
+		<enunciado>¿Qué es scraping en RPA?</enunciado>
+		<respuesta>Diseñar logos</respuesta>
+		<es_correcta>0</es_correcta>
+	</ROW>
+
+	<ROW>
+		<pregunta_id>18</pregunta_id>
+		<enunciado>¿Qué es scraping en RPA?</enunciado>
+		<respuesta>Editar vídeos</respuesta>
+		<es_correcta>0</es_correcta>
+	</ROW>
+
+	<ROW>
+		<pregunta_id>19</pregunta_id>
+		<enunciado>¿Qué ventaja tiene RPA?</enunciado>
+		<respuesta>Ahorro de tiempo</respuesta>
+		<es_correcta>1</es_correcta>
+	</ROW>
+
+	<ROW>
+		<pregunta_id>19</pregunta_id>
+		<enunciado>¿Qué ventaja tiene RPA?</enunciado>
+		<respuesta>Más errores</respuesta>
+		<es_correcta>0</es_correcta>
+	</ROW>
+
+	<ROW>
+		<pregunta_id>19</pregunta_id>
+		<enunciado>¿Qué ventaja tiene RPA?</enunciado>
+		<respuesta>Mayor coste</respuesta>
+		<es_correcta>0</es_correcta>
+	</ROW>
+
+	<ROW>
+		<pregunta_id>20</pregunta_id>
+		<enunciado>¿Qué desventaja tiene RPA?</enunciado>
+		<respuesta>Dependencia tecnológica</respuesta>
+		<es_correcta>1</es_correcta>
+	</ROW>
+
+	<ROW>
+		<pregunta_id>20</pregunta_id>
+		<enunciado>¿Qué desventaja tiene RPA?</enunciado>
+		<respuesta>Más velocidad</respuesta>
+		<es_correcta>0</es_correcta>
+	</ROW>
+
+	<ROW>
+		<pregunta_id>20</pregunta_id>
+		<enunciado>¿Qué desventaja tiene RPA?</enunciado>
+		<respuesta>Más eficiencia</respuesta>
+		<es_correcta>0</es_correcta>
+	</ROW>
+
+	<ROW>
+		<pregunta_id>21</pregunta_id>
+		<enunciado>¿Qué tipo de empresa usa RPA?</enunciado>
+		<respuesta>Todas</respuesta>
+		<es_correcta>1</es_correcta>
+	</ROW>
+
+	<ROW>
+		<pregunta_id>21</pregunta_id>
+		<enunciado>¿Qué tipo de empresa usa RPA?</enunciado>
+		<respuesta>Ninguna</respuesta>
+		<es_correcta>0</es_correcta>
+	</ROW>
+
+	<ROW>
+		<pregunta_id>21</pregunta_id>
+		<enunciado>¿Qué tipo de empresa usa RPA?</enunciado>
+		<respuesta>Solo grandes</respuesta>
+		<es_correcta>0</es_correcta>
+	</ROW>
+
+	<ROW>
+		<pregunta_id>22</pregunta_id>
+		<enunciado>¿Qué hace Blue Prism?</enunciado>
+		<respuesta>Plataforma RPA</respuesta>
+		<es_correcta>1</es_correcta>
+	</ROW>
+
+	<ROW>
+		<pregunta_id>22</pregunta_id>
+		<enunciado>¿Qué hace Blue Prism?</enunciado>
+		<respuesta>Juego</respuesta>
+		<es_correcta>0</es_correcta>
+	</ROW>
+
+	<ROW>
+		<pregunta_id>22</pregunta_id>
+		<enunciado>¿Qué hace Blue Prism?</enunciado>
+		<respuesta>Red social</respuesta>
+		<es_correcta>0</es_correcta>
+	</ROW>
+
+	<ROW>
+		<pregunta_id>23</pregunta_id>
+		<enunciado>¿Qué es un bot atendido?</enunciado>
+		<respuesta>Trabaja con usuario</respuesta>
+		<es_correcta>1</es_correcta>
+	</ROW>
+
+	<ROW>
+		<pregunta_id>23</pregunta_id>
+		<enunciado>¿Qué es un bot atendido?</enunciado>
+		<respuesta>No trabaja</respuesta>
+		<es_correcta>0</es_correcta>
+	</ROW>
+
+	<ROW>
+		<pregunta_id>23</pregunta_id>
+		<enunciado>¿Qué es un bot atendido?</enunciado>
+		<respuesta>Solo manual</respuesta>
+		<es_correcta>0</es_correcta>
+	</ROW>
+
+	<ROW>
+		<pregunta_id>24</pregunta_id>
+		<enunciado>¿Qué es un bot no atendido?</enunciado>
+		<respuesta>Trabaja solo</respuesta>
+		<es_correcta>1</es_correcta>
+	</ROW>
+
+	<ROW>
+		<pregunta_id>24</pregunta_id>
+		<enunciado>¿Qué es un bot no atendido?</enunciado>
+		<respuesta>Con humano</respuesta>
+		<es_correcta>0</es_correcta>
+	</ROW>
+
+	<ROW>
+		<pregunta_id>24</pregunta_id>
+		<enunciado>¿Qué es un bot no atendido?</enunciado>
+		<respuesta>Nunca</respuesta>
+		<es_correcta>0</es_correcta>
+	</ROW>
+
+	<ROW>
+		<pregunta_id>25</pregunta_id>
+		<enunciado>¿Qué proceso es repetitivo?</enunciado>
+		<respuesta>Repetir tareas</respuesta>
+		<es_correcta>1</es_correcta>
+	</ROW>
+
+	<ROW>
+		<pregunta_id>25</pregunta_id>
+		<enunciado>¿Qué proceso es repetitivo?</enunciado>
+		<respuesta>Crear arte</respuesta>
+		<es_correcta>0</es_correcta>
+	</ROW>
+
+	<ROW>
+		<pregunta_id>25</pregunta_id>
+		<enunciado>¿Qué proceso es repetitivo?</enunciado>
+		<respuesta>Innovar</respuesta>
+		<es_correcta>0</es_correcta>
+	</ROW>
+
+	<ROW>
+		<pregunta_id>26</pregunta_id>
+		<enunciado>¿RPA necesita supervisión?</enunciado>
+		<respuesta>A veces</respuesta>
+		<es_correcta>1</es_correcta>
+	</ROW>
+
+	<ROW>
+		<pregunta_id>26</pregunta_id>
+		<enunciado>¿RPA necesita supervisión?</enunciado>
+		<respuesta>Nunca</respuesta>
+		<es_correcta>0</es_correcta>
+	</ROW>
+
+	<ROW>
+		<pregunta_id>26</pregunta_id>
+		<enunciado>¿RPA necesita supervisión?</enunciado>
+		<respuesta>Siempre</respuesta>
+		<es_correcta>0</es_correcta>
+	</ROW>
+
+	<ROW>
+		<pregunta_id>27</pregunta_id>
+		<enunciado>¿Qué es OCR?</enunciado>
+		<respuesta>Reconocimiento de texto</respuesta>
+		<es_correcta>1</es_correcta>
+	</ROW>
+
+	<ROW>
+		<pregunta_id>27</pregunta_id>
+		<enunciado>¿Qué es OCR?</enunciado>
+		<respuesta>Audio</respuesta>
+		<es_correcta>0</es_correcta>
+	</ROW>
+
+	<ROW>
+		<pregunta_id>27</pregunta_id>
+		<enunciado>¿Qué es OCR?</enunciado>
+		<respuesta>Video</respuesta>
+		<es_correcta>0</es_correcta>
+	</ROW>
+
+	<ROW>
+		<pregunta_id>28</pregunta_id>
+		<enunciado>¿RPA puede leer PDFs?</enunciado>
+		<respuesta>Sí</respuesta>
+		<es_correcta>1</es_correcta>
+	</ROW>
+
+	<ROW>
+		<pregunta_id>28</pregunta_id>
+		<enunciado>¿RPA puede leer PDFs?</enunciado>
+		<respuesta>No</respuesta>
+		<es_correcta>0</es_correcta>
+	</ROW>
+
+	<ROW>
+		<pregunta_id>28</pregunta_id>
+		<enunciado>¿RPA puede leer PDFs?</enunciado>
+		<respuesta>Nunca</respuesta>
+		<es_correcta>0</es_correcta>
+	</ROW>
+
+	<ROW>
+		<pregunta_id>29</pregunta_id>
+		<enunciado>¿Qué es automatización?</enunciado>
+		<respuesta>Uso de tecnología para tareas</respuesta>
+		<es_correcta>1</es_correcta>
+	</ROW>
+
+	<ROW>
+		<pregunta_id>29</pregunta_id>
+		<enunciado>¿Qué es automatización?</enunciado>
+		<respuesta>Manual</respuesta>
+		<es_correcta>0</es_correcta>
+	</ROW>
+
+	<ROW>
+		<pregunta_id>29</pregunta_id>
+		<enunciado>¿Qué es automatización?</enunciado>
+		<respuesta>Analógico</respuesta>
+		<es_correcta>0</es_correcta>
+	</ROW>
+
+	<ROW>
+		<pregunta_id>30</pregunta_id>
+		<enunciado>¿Qué hace un desarrollador RPA?</enunciado>
+		<respuesta>Crea automatizaciones</respuesta>
+		<es_correcta>1</es_correcta>
+	</ROW>
+
+	<ROW>
+		<pregunta_id>30</pregunta_id>
+		<enunciado>¿Qué hace un desarrollador RPA?</enunciado>
+		<respuesta>Diseña juegos</respuesta>
+		<es_correcta>0</es_correcta>
+	</ROW>
+
+	<ROW>
+		<pregunta_id>30</pregunta_id>
+		<enunciado>¿Qué hace un desarrollador RPA?</enunciado>
+		<respuesta>Pinta</respuesta>
+		<es_correcta>0</es_correcta>
+	</ROW>
+
+	<ROW>
+		<pregunta_id>31</pregunta_id>
+		<enunciado>¿Qué herramienta es low-code?</enunciado>
+		<respuesta>UiPath</respuesta>
+		<es_correcta>1</es_correcta>
+	</ROW>
+
+	<ROW>
+		<pregunta_id>31</pregunta_id>
+		<enunciado>¿Qué herramienta es low-code?</enunciado>
+		<respuesta>Paint</respuesta>
+		<es_correcta>0</es_correcta>
+	</ROW>
+
+	<ROW>
+		<pregunta_id>31</pregunta_id>
+		<enunciado>¿Qué herramienta es low-code?</enunciado>
+		<respuesta>Chrome</respuesta>
+		<es_correcta>0</es_correcta>
+	</ROW>
+
+	<ROW>
+		<pregunta_id>32</pregunta_id>
+		<enunciado>¿Qué es workflow?</enunciado>
+		<respuesta>Flujo de trabajo</respuesta>
+		<es_correcta>1</es_correcta>
+	</ROW>
+
+	<ROW>
+		<pregunta_id>32</pregunta_id>
+		<enunciado>¿Qué es workflow?</enunciado>
+		<respuesta>Imagen</respuesta>
+		<es_correcta>0</es_correcta>
+	</ROW>
+
+	<ROW>
+		<pregunta_id>32</pregunta_id>
+		<enunciado>¿Qué es workflow?</enunciado>
+		<respuesta>Archivo</respuesta>
+		<es_correcta>0</es_correcta>
+	</ROW>
+
+	<ROW>
+		<pregunta_id>33</pregunta_id>
+		<enunciado>¿Qué hace un trigger?</enunciado>
+		<respuesta>Inicia proceso</respuesta>
+		<es_correcta>1</es_correcta>
+	</ROW>
+
+	<ROW>
+		<pregunta_id>33</pregunta_id>
+		<enunciado>¿Qué hace un trigger?</enunciado>
+		<respuesta>Detiene todo</respuesta>
+		<es_correcta>0</es_correcta>
+	</ROW>
+
+	<ROW>
+		<pregunta_id>33</pregunta_id>
+		<enunciado>¿Qué hace un trigger?</enunciado>
+		<respuesta>Elimina datos</respuesta>
+		<es_correcta>0</es_correcta>
+	</ROW>
+
+	<ROW>
+		<pregunta_id>34</pregunta_id>
+		<enunciado>¿RPA funciona con Excel?</enunciado>
+		<respuesta>Sí</respuesta>
+		<es_correcta>1</es_correcta>
+	</ROW>
+
+	<ROW>
+		<pregunta_id>34</pregunta_id>
+		<enunciado>¿RPA funciona con Excel?</enunciado>
+		<respuesta>No</respuesta>
+		<es_correcta>0</es_correcta>
+	</ROW>
+
+	<ROW>
+		<pregunta_id>34</pregunta_id>
+		<enunciado>¿RPA funciona con Excel?</enunciado>
+		<respuesta>Nunca</respuesta>
+		<es_correcta>0</es_correcta>
+	</ROW>
+
+	<ROW>
+		<pregunta_id>35</pregunta_id>
+		<enunciado>¿Qué es integración?</enunciado>
+		<respuesta>Conectar sistemas</respuesta>
+		<es_correcta>1</es_correcta>
+	</ROW>
+
+	<ROW>
+		<pregunta_id>35</pregunta_id>
+		<enunciado>¿Qué es integración?</enunciado>
+		<respuesta>Borrar datos</respuesta>
+		<es_correcta>0</es_correcta>
+	</ROW>
+
+	<ROW>
+		<pregunta_id>35</pregunta_id>
+		<enunciado>¿Qué es integración?</enunciado>
+		<respuesta>Diseñar</respuesta>
+		<es_correcta>0</es_correcta>
+	</ROW>
+
+	<ROW>
+		<pregunta_id>36</pregunta_id>
+		<enunciado>¿RPA reduce errores?</enunciado>
+		<respuesta>Sí</respuesta>
+		<es_correcta>1</es_correcta>
+	</ROW>
+
+	<ROW>
+		<pregunta_id>36</pregunta_id>
+		<enunciado>¿RPA reduce errores?</enunciado>
+		<respuesta>No</respuesta>
+		<es_correcta>0</es_correcta>
+	</ROW>
+
+	<ROW>
+		<pregunta_id>36</pregunta_id>
+		<enunciado>¿RPA reduce errores?</enunciado>
+		<respuesta>Nunca</respuesta>
+		<es_correcta>0</es_correcta>
+	</ROW>
+
+	<ROW>
+		<pregunta_id>37</pregunta_id>
+		<enunciado>¿Qué es un proceso manual?</enunciado>
+		<respuesta>Hecho por humanos</respuesta>
+		<es_correcta>1</es_correcta>
+	</ROW>
+
+	<ROW>
+		<pregunta_id>37</pregunta_id>
+		<enunciado>¿Qué es un proceso manual?</enunciado>
+		<respuesta>Automático</respuesta>
+		<es_correcta>0</es_correcta>
+	</ROW>
+
+	<ROW>
+		<pregunta_id>37</pregunta_id>
+		<enunciado>¿Qué es un proceso manual?</enunciado>
+		<respuesta>Robot</respuesta>
+		<es_correcta>0</es_correcta>
+	</ROW>
+
+	<ROW>
+		<pregunta_id>38</pregunta_id>
+		<enunciado>¿Qué hace un robot software?</enunciado>
+		<respuesta>Automatiza tareas</respuesta>
+		<es_correcta>1</es_correcta>
+	</ROW>
+
+	<ROW>
+		<pregunta_id>38</pregunta_id>
+		<enunciado>¿Qué hace un robot software?</enunciado>
+		<respuesta>Cocina</respuesta>
+		<es_correcta>0</es_correcta>
+	</ROW>
+
+	<ROW>
+		<pregunta_id>38</pregunta_id>
+		<enunciado>¿Qué hace un robot software?</enunciado>
+		<respuesta>Dibuja</respuesta>
+		<es_correcta>0</es_correcta>
+	</ROW>
+
+	<ROW>
+		<pregunta_id>39</pregunta_id>
+		<enunciado>¿Qué es eficiencia?</enunciado>
+		<respuesta>Hacer más con menos</respuesta>
+		<es_correcta>1</es_correcta>
+	</ROW>
+
+	<ROW>
+		<pregunta_id>39</pregunta_id>
+		<enunciado>¿Qué es eficiencia?</enunciado>
+		<respuesta>Perder tiempo</respuesta>
+		<es_correcta>0</es_correcta>
+	</ROW>
+
+	<ROW>
+		<pregunta_id>39</pregunta_id>
+		<enunciado>¿Qué es eficiencia?</enunciado>
+		<respuesta>Gastar más</respuesta>
+		<es_correcta>0</es_correcta>
+	</ROW>
+
+	<ROW>
+		<pregunta_id>40</pregunta_id>
+		<enunciado>¿RPA es escalable?</enunciado>
+		<respuesta>Sí</respuesta>
+		<es_correcta>1</es_correcta>
+	</ROW>
+
+	<ROW>
+		<pregunta_id>40</pregunta_id>
+		<enunciado>¿RPA es escalable?</enunciado>
+		<respuesta>No</respuesta>
+		<es_correcta>0</es_correcta>
+	</ROW>
+
+	<ROW>
+		<pregunta_id>40</pregunta_id>
+		<enunciado>¿RPA es escalable?</enunciado>
+		<respuesta>Nunca</respuesta>
+		<es_correcta>0</es_correcta>
+	</ROW>
+</DATA>
